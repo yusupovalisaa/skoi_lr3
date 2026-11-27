@@ -1,0 +1,15 @@
+{
+  "train_size": 12000,
+  "val_size": 3000,
+  "best_epoch": 16,
+  "best_scores": {
+    "epoch": 16,
+    "train_loss": 0.0699488376379013,
+    "val_loss": 0.08824102240800857,
+    "train_accuracy": 0.98125,
+    "val_accuracy": 0.9773333333333334,
+    "val_macro_f1": 0.9773303893501621
+  },
+  "numpy": "2.3.5",
+  "seed": 42
+}
